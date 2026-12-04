@@ -33,6 +33,8 @@ bibliography: references.bib
 citation:
   type: article-journal
   container-title: "Computo"
+  volume: 3
+  issue: 5
   doi: "10.57750/9vvx-eq57"
   publisher: "French Statistical Society"
   issn: "2824-7795"
